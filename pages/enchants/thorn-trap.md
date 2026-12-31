@@ -23,7 +23,7 @@ Against players it has extra limits.
 
 ## Where you get the book
 
-- Found in: daily quests (they open on 2 January) and chests in the world.
+- Found in: daily quests and chests in the world.
 
 Put the book on your item at an anvil. See [[systems/enchanting-survival|how enchanting works]].
 <!-- wikigen:end -->

@@ -72,7 +72,7 @@ generated: true
 - /delves: delves
 - /tower: the Tower
 - /expedition: long trips
-- /quests: quests (from 2 January)
+- /quests: quests (from 1 January, 9 AM)
 
 ## Looks and home
 

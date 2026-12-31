@@ -21,7 +21,7 @@ Numbers with a slash are for level 1, 2, 3 in that order.
 
 ## Where you get the book
 
-- Found in: [[bosses/elites|elites]] and daily quests (they open on 2 January).
+- Found in: [[bosses/elites|elites]] and daily quests.
 
 Put the book on your item at an anvil. See [[systems/enchanting-survival|how enchanting works]].
 <!-- wikigen:end -->

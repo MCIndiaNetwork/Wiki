@@ -4,14 +4,14 @@ server: survival
 category: ""
 rarity: ""
 icon: ""
-summary: Ten quest lines from ten people at spawn. They open on 2 January.
+summary: Ten quest lines from ten people at spawn. They open on 1 January.
 tags: [quest]
 order: 1
 hidden: false
 generated: true
 ---
 <!-- wikigen:start -->
-Type /quests. The quest lines and boards open on 2 January 2027 at 18:00 India time.
+Type /quests. The quest lines and boards open on 1 January 2027 at 9:00 India time.
 
 ## How to start
 

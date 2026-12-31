@@ -21,7 +21,7 @@ It does nothing against players.
 
 ## Where you get the book
 
-- Found in: farming and daily quests (they open on 2 January).
+- Found in: farming and daily quests.
 
 Put the book on your item at an anvil. See [[systems/enchanting-survival|how enchanting works]].
 <!-- wikigen:end -->
