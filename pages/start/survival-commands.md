@@ -72,7 +72,9 @@ generated: true
 - /delves: delves
 - /tower: the Tower
 - /expedition: long trips
-- /quests: quests (from 1 January, 9 AM)
+- /quests: quests
+- /wheel: the Wheel Book
+- /dungeon: the story dungeon
 
 ## Looks and home
 

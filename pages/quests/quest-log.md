@@ -4,33 +4,34 @@ server: survival
 category: ""
 rarity: ""
 icon: ""
-summary: Ten quest lines from ten people at spawn. They open on 1 January.
+summary: Ten quest lines from ten people at spawn.
 tags: [quest]
 order: 1
 hidden: false
 generated: true
 ---
 <!-- wikigen:start -->
-Type /quests. The quest lines and boards open on 1 January 2027 at 9:00 India time.
+Type /quests. The quest lines and boards are open.
 
 ## How to start
 
 Go to the village part of spawn and click a person. Pick a line and follow the steps. /quests shows where you are.
 
-## The ten people
+## The lines
 
-- Albus, young blacksmith: the line "Again".
-- Althea, enchantress: the line "What the Objects Say".
-- Argus, sage: the line "The Torn Page".
-- Aurelia, merchant: the line "One Stall".
-- Celestia, witch: the line "Pale Tracks".
-- Elara, keeper of the Char'inn: the line "A Bowl for a Bowl".
-- Hary, farmer: the line "Bare Ground".
-- Kyate, engineer: the line "Seven Nights to Lamps".
-- Marlowe, explorer: the line "The Map With Holes".
-- Rorik, watch leader: the line "Three Cold Camps".
+- [[quests/again|Again]]: Albus, young blacksmith.
+- [[quests/what-the-objects-say|What the Objects Say]]: Althea, enchantress.
+- [[quests/the-torn-page|The Torn Page]]: Argus, sage.
+- [[quests/one-stall|One Stall]]: Aurelia, merchant.
+- [[quests/pale-tracks|Pale Tracks]]: Celestia, witch.
+- [[quests/a-bowl-for-a-bowl|A Bowl for a Bowl]]: Elara, keeper of the Char'inn.
+- [[quests/bare-ground|Bare Ground]]: Hary, farmer.
+- [[quests/seven-nights-to-lamps|Seven Nights to Lamps]]: Kyate, engineer.
+- [[quests/the-map-with-holes|The Map With Holes]]: Marlowe, explorer.
+- [[quests/three-cold-camps|Three Cold Camps]]: Rorik, watch leader.
+- [[quests/the-first-smoke|The First Smoke]]: a tale that starts with Elara.
 
 Each line rewards items, books, Dust, keys, titles or furniture.
 
-See also [[quests/daily-quests|daily quests]].
+See also [[quests/daily-quests|daily quests]]. The chapter has [[quests/story-of-the-frost-north|its own story]] too.
 <!-- wikigen:end -->
