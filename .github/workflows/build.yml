@@ -1,0 +1,31 @@
+# Checks every page and publishes dist/wiki.json to the "dist" branch. No secrets needed.
+name: wiki
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: wiki-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # the date of each page's last change
+      - run: cd tools && python3 -m unittest test_build
+      - run: python3 tools/build.py
+      - name: Publish to the dist branch
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b dist
+          git add -A
+          git -c user.name=wiki-bot -c user.email=wiki-bot@users.noreply.github.com commit -qm "build ${GITHUB_SHA}"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}" dist

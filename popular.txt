@@ -1,0 +1,7 @@
+# pages shown in the "Popular" row on the wiki home, one per line
+start/how-to-join
+start/faq
+systems/claims
+systems/minions
+ranks/rank-ladder
+systems/voting-survival
