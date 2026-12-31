@@ -4,21 +4,36 @@ server: survival
 category: ""
 rarity: ""
 icon: ""
-summary: Fishing finds and server fish records.
-tags: [fish]
-order: 100
+summary: The fish book has 81 fish in 8 waters.
+tags: [fish, fishing]
+order: 1
 hidden: false
 generated: true
 ---
 <!-- wikigen:start -->
-Fishing works like in Minecraft, with extras: a catch can also give an enchant book or gear.
+Type /fish to open your fish book. It shows every fish, your best one and how many you caught.
 
-## Fish records
+## How it works
 
-- Cod: the server record holder gets the title Cod Captain.
-- Salmon: the server record holder gets the title Salmon King.
-- Tropical Fish: the server record holder gets the title Reef Master.
-- Pufferfish: the server record holder gets the title Puffer Tamer.
+- Fish with a rod. Fish of the book come with a small mini game.
+- Each fish has a rarity and needs an angler level.
+- Some fish come only at day or night, in some weather or season. The book shows when.
+- A catch can also give an enchant book or gear.
 
-See your records at the [[systems/item-bench|Item Bench]]. Join [[events/anglers-week|Angler's Week]] each week.
+## Waters
+
+- [[fish/river-fish|River]]
+- [[fish/swamp-fish|Swamp]]
+- [[fish/warm-sea-fish|Warm Sea]]
+- [[fish/cold-sea-fish|Cold Sea]]
+- [[fish/deep-sea-fish|Deep Sea]]
+- [[fish/cave-water-fish|Cave Water]]
+- [[fish/nether-lava-fish|Nether Lava]]
+- [[fish/end-void-fish|End Void]]
+
+## More
+
+- [[fish/fishing-rods|Fishing rods]]
+- [[events/anglers-week|Angler's Week tournament]]
+- Some special places hide in the world. Read the riddles in the fish book and find them.
 <!-- wikigen:end -->

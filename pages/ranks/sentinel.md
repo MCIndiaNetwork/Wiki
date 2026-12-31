@@ -34,6 +34,7 @@ facts:
 - 10 hopper slots
 - mining in [[places/emberkeep|Emberkeep]]
 - the [[places/soul-hollow|Soul Hollow]] Crypt zone
+- [[dungeons/the-void-sanctum|The Void Sanctum]]
 
 Higher ranks pay an island tax from the Island Bank every 2 weeks. For Sentinel it is 10,000 BlockCoin.
 

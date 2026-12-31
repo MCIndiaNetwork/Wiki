@@ -79,6 +79,24 @@ The commands players use most on OneBlock.
 | `/dailyrewards` | reward chests |
 | `/colosseum` | enter the Colosseum |
 | `/mobrush` | join Mob Rush |
+| `/worldboss` | join the world boss |
+| `/games` | Games House |
+| `/quick` | quick events |
+| `/tokens` | your Event Tokens |
+
+## Adventures
+
+| Command | What it does |
+| --- | --- |
+| `/quests` | quests of the spawn people |
+| `/islets` | sail to the sky islets |
+| `/expedition` | Crypt expeditions |
+| `/beasts` | Beast Pens |
+| `/houses` | Merchant Houses |
+| `/visitors` | island visitors |
+| `/afkzone` | AFK Zone |
+| `/bench` | Item Bench |
+| `/enchanter` | enchant books and named items |
 
 ## Help
 

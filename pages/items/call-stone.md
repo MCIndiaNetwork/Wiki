@@ -18,8 +18,8 @@ A boss in an old building stays fallen. A Call Stone brings it back.
 
 ## Recipe (any order)
 
-- 4 x diamond
-- 2 x gold block
+- 3 x diamond block
+- 3 x gold block
 - 2 x amethyst block
 - 1 x bone block
 

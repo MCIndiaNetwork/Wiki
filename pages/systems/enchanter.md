@@ -4,7 +4,7 @@ server: survival
 category: ""
 rarity: ""
 icon: ""
-summary: Buy Common and Uncommon enchant books with XP levels.
+summary: Buy Common and Uncommon enchant books.
 tags: [enchant, xp]
 order: 100
 hidden: false
@@ -15,8 +15,8 @@ Type /enchanter, or click the Enchanter person at spawn.
 
 ## Prices for level I
 
-- Common book: 10 XP levels.
-- Uncommon book: 20 XP levels.
+- Common book: 30 XP levels, 50 money and 60 Dust.
+- Uncommon book: 45 XP levels, 150 money and 150 Dust.
 
 You can buy 5 books a day. Rare and Epic books are not sold: you find them.
 

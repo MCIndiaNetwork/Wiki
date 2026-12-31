@@ -15,7 +15,11 @@ Type /menu. Every button opens one thing.
 
 ## Play
 
-- /events, /tournaments, /jobs, /guild, /bosses
+- /events, /tournaments, /jobs, /guild, /bosses, /games, /rush, /arena, /delves, /tower, /expedition
+
+## Your things
+
+- /fish, /harvest, /gear, /wardrobe, /toolskins, /furniture, /carpenter, /beastbook, /homestead, /daily, /tokens
 
 ## Move
 

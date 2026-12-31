@@ -24,11 +24,11 @@ Stats: fish size 8. Make it at [[systems/forge|the Forge]] (Forge tier 2). Unloc
 
 ## Void Rod
 
-Stats: fish size 12. Make it at [[systems/forge|the Forge]] (Forge tier 3). Unlocks at tier 2 of the [[quests/collection-lapis|Lapis]] collection. Materials: 4 x Bluesoul ingot, 1 x Raw Bluesoul, 20 x Voidstone. It also costs 30 experience levels. Research takes 2 hours.
+Stats: fish size 12. Make it at [[systems/forge|the Forge]] (Forge tier 3). Unlocks at tier 2 of the [[quests/collection-lapis|Lapis]] collection. Materials: 4 x Bluesoul ingot, 1 x Raw Bluesoul, 20 x Voidstone. It also costs 60 experience levels. Research takes 2 hours.
 
 ## Solar Rod
 
-Stats: fish size 16. Make it at [[systems/forge|the Forge]] (Forge tier 4). Unlocks at tier 3 of the [[quests/collection-gold|Gold]] collection. Materials: 20 x Phase Core, 1 x Raw Solar, 7 x Solar Ingot. It also costs 60 experience levels. Research takes 8 hours.
+Stats: fish size 16. Make it at [[systems/forge|the Forge]] (Forge tier 4). Unlocks at tier 3 of the [[quests/collection-gold|Gold]] collection. Materials: 20 x Phase Core, 1 x Raw Solar, 7 x Solar Ingot. It also costs 75 experience levels. Research takes 8 hours.
 
 ## Myth Rod
 

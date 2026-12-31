@@ -20,7 +20,7 @@ The Solar Blade is a sword you make yourself.
 
 ## How to get it
 
-Make it at [[systems/forge|the Forge]] (Forge tier 4). Unlocks at tier 3 of the [[quests/collection-gold|Gold]] collection. Materials: 20 x Phase Core, 7 x Solar Ingot, 1 x Raw Solar. It also costs 60 experience levels. Research takes 8 hours.
+Make it at [[systems/forge|the Forge]] (Forge tier 4). Unlocks at tier 3 of the [[quests/collection-gold|Gold]] collection. Materials: 20 x Phase Core, 7 x Solar Ingot, 1 x Raw Solar. It also costs 75 experience levels. Research takes 8 hours.
 
 The quality you roll when you claim it changes the final numbers.
 

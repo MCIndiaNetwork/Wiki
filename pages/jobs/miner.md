@@ -23,35 +23,35 @@ You get XP when you break stone, break ore, break ancient debris and beat an eli
 
 ## Skills for everyone
 
-- Level 10, Ore Sense: sneak and hit stone with a pickaxe to count the ores within 4 blocks of it.
-- Level 20, Torch Toss: sneak and right click the air with a torch to put it on a block up to 8 away.
-- Level 45, Ladder Kit: craft a kit that puts up to 16 ladders down a wall with one click.
-- Level 65, Lava Call: sneak and drop your pickaxe key to show lava behind the block you look at.
+- Level 10, Ore Sense: Sneak and hit stone with a pickaxe: you read how many ores are 4 blocks or less from it.
+- Level 20, Torch Toss: Sneak and right click the air with a torch: it goes on a block up to 8 away.
+- Level 45, Ladder Kit: Make a Ladder Kit: use it on a wall to put up to 16 ladders down at once.
+- Level 65, Lava Call: Sneak, look at a block and drop your pickaxe: you keep it and read if lava is behind.
 
 ## Branch: Prospector
 
-- Level 30, Surveyor: sneak and right click the ground with a pickaxe to count the ores in your chunk, one time each 5 minutes.
-- Level 50, Vein Reader: choose one ore in the menu, then sneak and right click with a compass to get the direction to it, one time each 10 minutes.
-- Level 75, Deep Reader: your Surveyor also reads the 8 chunks around you.
-- Level 95, Survey Paper: write your chunk count on a paper and give it to another player.
+- Level 30, Surveyor: Sneak and right click the ground with a pickaxe: you read the ores in your 16 by 16 area, once in 5 minutes.
+- Level 50, Vein Reader: Pick an ore here, then sneak and right click with a compass: it shows the way to it, once in 10 minutes.
+- Level 75, Deep Reader: Your Surveyor also reads the 8 areas around you.
+- Level 95, Survey Paper: Make Survey Paper: right click to write your ore count on it, then give it to a friend.
 
 ## Branch: Tunneller
 
-- Level 30, Quiet Pick: sneak and mine a silverfish block and no silverfish comes out.
-- Level 50, Rail Roll: craft a roll that lays 16 of your rails in a line.
-- Level 75, Ladder Run: sneak and right click a ladder with an empty hand to go to the top of it.
-- Level 95, Cart Call: sneak and right click a rail with an empty hand to bring your last minecart there.
+- Level 30, Quiet Pick: Sneak while you mine a silverfish block: no silverfish comes out.
+- Level 50, Rail Roll: Make a Rail Roll: right click the ground to lay up to 16 of your rails in a line.
+- Level 75, Ladder Run: Sneak and right click a ladder with an empty hand: you go to the top of it.
+- Level 95, Cart Call: Sneak and right click a rail with an empty hand: your last minecart comes there.
 
 ## Branch: Gem Cutter
 
-- Level 30, Cut Gems: cut amethyst and flint into coloured gem glass.
-- Level 50, Quartz Facet: craft a tool that changes the look of a placed quartz block.
-- Level 75, Geode Call: sneak and right click with a brush to find a geode near you.
-- Level 95, Gem Colour: choose the colour of the gem glass you cut.
+- Level 30, Cut Gems: Make Cut Gems: turn amethyst, glass and flint into coloured gem glass.
+- Level 50, Quartz Facet: Make a Quartz Facet: right click a quartz block with it to change its look.
+- Level 75, Geode Call: Sneak and right click with a brush: it points to a geode near you.
+- Level 95, Gem Colour: Pick the colour of the gem glass that you cut.
 
 ## Job items
 
-- [[items/ladder-kit|Ladder Kit]], [[items/survey-paper|Survey Paper]], [[items/rail-roll|Rail Roll]], [[items/quartz-facet|Quartz Facet]] and [[items/miner-pie|Miner Pie]].
+- [[items/ladder-kit|Ladder Kit]], [[items/survey-paper|Survey Paper]], [[items/rail-roll|Rail Roll]], [[items/quartz-facet|Quartz Facet]], [[items/miner-pie|Miner Pie]], [[items/rescue-rope|Rescue Rope]], [[items/gem-lamp|Gem Lamp]], [[items/deep-lantern|Deep Lantern]] and [[items/ore-atlas|Ore Atlas]].
 
 ## Work orders
 

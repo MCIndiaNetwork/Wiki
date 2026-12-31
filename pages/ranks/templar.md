@@ -35,6 +35,7 @@ facts:
 - mining in [[places/the-sunken-choir|The Sunken Choir]]
 - the [[places/ashfields|Ashfields]] Crypt zone
 - [[dungeons/the-deep-catacomb|The Deep Catacomb]]
+- [[dungeons/the-soulwater-hollow|The Soulwater Hollow]]
 
 Higher ranks pay an island tax from the Island Bank every 2 weeks. For Templar it is 1,500 BlockCoin.
 

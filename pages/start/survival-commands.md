@@ -61,6 +61,36 @@ generated: true
 - /guild and /gc: guilds
 - /ranks: rank up
 - /vote: vote
+- /quick: quick events
+- /wevent join and leave: big and weekly events
+- /worldboss: where the world boss is
+- /warbands: about warbands
+- /omen: Omen Candles
+- /games: the Games House
+- /rush: Mob Rush
+- /arena: PvP arena
+- /delves: delves
+- /tower: the Tower
+- /expedition: long trips
+- /quests: quests (from 2 January)
+
+## Looks and home
+
+- /wardrobe and /toolskins: looks
+- /furniture and /carpenter: furniture
+- /homestead: build orders
+- /beastbook: Beast Book
+- /gear: gear sets
+- /fish: fish book
+- /harvest: farm book and kitchen
+
+## Other
+
+- /daily: daily reward
+- /tokens: Event Tokens
+- /trade name: trade window
+- /limits: chunk limits
+- /afkzone: AFK Zone
 
 ## Talk
 

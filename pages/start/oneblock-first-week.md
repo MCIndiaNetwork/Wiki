@@ -30,6 +30,13 @@ You do not need to do all of this. Pick what you like.
 - Fill the [[quests/waymarks|Waymarks]] track.
 - Join [[events/tournaments-oneblock|tournaments]].
 
+## New things
+
+- Meet the people of [[quests/quest-street|quest street]].
+- Sail to the [[places/sky-islets|sky islets]].
+- Play in the [[events/games-house|Games House]].
+- Fight the [[bosses/skyrend|world boss]] at 7 PM India time.
+
 ## Adventure
 
 - Reach [[ranks/ranger|your first rank]].

@@ -40,6 +40,18 @@ generated: true
 - `/enchants` enchant list
 - `/cook` dishes
 
+## Adventures
+
+- `/quests` quests
+- `/islets` sky islets
+- `/expedition` expeditions
+- `/beasts` Beast Pens
+- `/houses` Merchant Houses
+- `/games` Games House
+- `/worldboss` world boss
+- `/quick` quick events
+- `/afkzone` AFK Zone
+
 ## Help
 
 - `/menu` main menu

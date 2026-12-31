@@ -16,7 +16,15 @@ Type /jobs or open /menu and click Jobs. Your level goes up when you work. Jobs 
 ## Open today
 
 - [[jobs/miner|Miner]]
+- [[jobs/smith|Smith]]
 - [[jobs/farmer|Farmer]]
+- [[jobs/cook|Cook]]
+- [[jobs/fisher|Fisher]]
+- [[jobs/hunter|Hunter]]
+- [[jobs/alchemist|Alchemist]]
+- [[jobs/builder|Builder]]
+- [[jobs/explorer|Explorer]]
+- [[jobs/trader|Trader]]
 
 ## Good to know
 

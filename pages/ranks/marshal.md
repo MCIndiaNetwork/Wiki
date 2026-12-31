@@ -35,6 +35,7 @@ facts:
 - mining in [[places/rimehold|Rimehold]]
 - the [[places/gravemoor|Gravemoor]] Crypt zone
 - [[dungeons/the-flooded-cistern|The Flooded Cistern]]
+- [[dungeons/the-cold-foundry|The Cold Foundry]]
 
 Higher ranks pay an island tax from the Island Bank every 2 weeks. For Marshal it is 500 BlockCoin.
 

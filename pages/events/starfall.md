@@ -13,7 +13,7 @@ facts:
   - Time: every day at 16:00
 ---
 <!-- wikigen:start -->
-Hit the fallen stars, or stand next to them, until they light up.
+Hit the fallen stars, or stand next to them, until they light up. Then the boss Vashtar comes. Watch the warnings and stand where it is safe.
 
 ## When
 

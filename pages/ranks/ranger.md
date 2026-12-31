@@ -33,6 +33,7 @@ facts:
 - 2 hopper slots
 - mining in [[places/cutters-rest|Cutter's Rest]]
 - the [[places/threshold|Threshold]] Crypt zone
+- [[dungeons/the-barrow-king|The Barrow King]]
 - [[dungeons/the-overgrown-cloister|The Overgrown Cloister]]
 
 See your progress with `/rank`. Next: [[ranks/marshal|Marshal]].

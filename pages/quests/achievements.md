@@ -13,7 +13,7 @@ generated: true
 <!-- wikigen:start -->
 Open your museum with `/trophies`. It shows achievements, records, lifetime counters and the titles you can wear (`/trophies titles`). Achievements never reset.
 
-There are 272 achievements.
+There are 286 achievements.
 
 ## Groups
 

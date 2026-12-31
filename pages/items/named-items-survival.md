@@ -17,14 +17,20 @@ Each find is yours: the loot is made for you. In the Item Bench and Enchanter wi
 
 ## Open today
 
+- [[items/boom-bush-hat|Boom Bush Hat]]
+- [[items/boom-bush|Boom Bush]]
+- [[items/cane-of-serenity|Cane of Serenity]]
+- [[items/catana|Catana]]
 - [[items/fuse-cap|Fuse Cap]]
 - [[items/grave-bell-lantern|Grave Bell Lantern]]
 - [[items/gravedigger-spade|Gravedigger Spade]]
+- [[items/gravewood-longbow|Gravewood Longbow]]
 - [[items/hex-hat|Hex Hat]]
 - [[items/rattlebone-bow|Rattlebone Bow]]
 - [[items/spider-climbers|Spider Climbers]]
+- [[items/yeet-bone|Yeet Bone]]
 
-More named items are built and open later.
+More named items come later in the story.
 
 Related: [[items/random-loot|random loot]], [[systems/item-bench|Item Bench]].
 <!-- wikigen:end -->

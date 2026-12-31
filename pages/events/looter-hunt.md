@@ -21,7 +21,7 @@ Every day at 14:30, 17:30 and 20:30, India time.
 
 ## Reward
 
-Win: 4 or 5 MCI Coin, 30 money and the money in your event bag.
+Win: 4 or 5 MCI Coin and the money in your event bag.
 
 ## Rules
 

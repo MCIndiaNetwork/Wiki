@@ -24,11 +24,11 @@ Stats: farming yield 4, mining efficiency 0.2. Make it at [[systems/forge|the Fo
 
 ## Void Hoe
 
-Stats: farming yield 6, mining efficiency 0.4. Make it at [[systems/forge|the Forge]] (Forge tier 3). Unlocks at tier 2 of the [[quests/collection-lapis|Lapis]] collection. Materials: 4 x Bluesoul ingot, 1 x Raw Bluesoul, 20 x Voidstone. It also costs 30 experience levels. Research takes 2 hours.
+Stats: farming yield 6, mining efficiency 0.4. Make it at [[systems/forge|the Forge]] (Forge tier 3). Unlocks at tier 2 of the [[quests/collection-lapis|Lapis]] collection. Materials: 4 x Bluesoul ingot, 1 x Raw Bluesoul, 20 x Voidstone. It also costs 60 experience levels. Research takes 2 hours.
 
 ## Solar Hoe
 
-Stats: farming yield 8, mining efficiency 0.6. Make it at [[systems/forge|the Forge]] (Forge tier 4). Unlocks at tier 3 of the [[quests/collection-gold|Gold]] collection. Materials: 20 x Phase Core, 1 x Raw Solar, 7 x Solar Ingot. It also costs 60 experience levels. Research takes 8 hours.
+Stats: farming yield 8, mining efficiency 0.6. Make it at [[systems/forge|the Forge]] (Forge tier 4). Unlocks at tier 3 of the [[quests/collection-gold|Gold]] collection. Materials: 20 x Phase Core, 1 x Raw Solar, 7 x Solar Ingot. It also costs 75 experience levels. Research takes 8 hours.
 
 ## Myth Hoe
 

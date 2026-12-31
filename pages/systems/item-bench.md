@@ -15,25 +15,39 @@ Type /bench, or click the Item Bench person at spawn.
 
 ## Tabs
 
-- Upgrade: from +0 to +10. It costs money and Dust. From +7 a try can fail: the item loses one level, you never lose the item.
-- Reroll: change the bonuses of an item.
+- Upgrade: from +0 to +10. It costs XP levels, money and Dust. From +7 a try can fail: the item loses one level, you never lose the item.
+- Reroll: change the bonuses of an item. The first time costs 30 XP levels, 300 money and 150 Dust (250 for a named item), and more each time after.
 - Break: turn gear or a book into [[items/dust|Dust]].
-- Join: put two items of the same kind together.
-- Move: move the + level to another item of the same kind. It costs one level and some Dust.
+- Join: put two items or books of the same kind together.
+- Move: move the + level to another item of the same kind. It costs one level, 30 XP levels and 400 Dust.
 - Records and history: your fish records and your steps.
 
-## Upgrade costs
+## Upgrade tries
 
-- +1: 50 money and 5 Dust
-- +2: 75 money and 10 Dust
-- +3: 100 money and 15 Dust
-- +4: 150 money and 20 Dust
-- +5: 200 money and 30 Dust
-- +6: 300 money and 40 Dust
-- +7: 400 money and 40 Dust
-- +8: 500 money and 50 Dust
-- +9: 700 money and 60 Dust
-- +10: 1000 money and 80 Dust
+| Try | XP levels | Money | Dust | Chance |
+| --- | --- | --- | --- | --- |
+| +1 | 20 | 50 | 60 | 100% |
+| +2 | 25 | 75 | 100 | 100% |
+| +3 | 30 | 100 | 140 | 100% |
+| +4 | 35 | 150 | 180 | 100% |
+| +5 | 40 | 200 | 220 | 100% |
+| +6 | 45 | 300 | 300 | 100% |
+| +7 | 50 | 400 | 300 | 70% |
+| +8 | 55 | 850 | 300 | 60% |
+| +9 | 60 | 1300 | 300 | 50% |
+| +10 | 75 | 2100 | 300 | 40% |
+
+## Join books into a higher level
+
+| Rarity | XP levels | Money | Dust |
+| --- | --- | --- | --- |
+| Common | 30 | 50 | 50 |
+| Uncommon | 45 | 100 | 100 |
+| Rare | 60 | 250 | 200 |
+| Epic | 75 | 500 | 400 |
+| Legendary | 100 | 1000 | 800 |
+
+A level III book costs 3 times the levels (100 at most), 3 times the money and 4 times the Dust.
 
 The menu shows the real numbers before each try.
 <!-- wikigen:end -->

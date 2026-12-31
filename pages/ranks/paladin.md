@@ -35,6 +35,7 @@ facts:
 - mining in [[places/aurum-shards|Aurum Shards]]
 - the [[places/deep-scar|Deep Scar]] Crypt zone
 - [[dungeons/the-burnt-nave|The Burnt Nave]]
+- [[dungeons/the-crystal-rift|The Crystal Rift]]
 
 Higher ranks pay an island tax from the Island Bank every 2 weeks. For Paladin it is 4,000 BlockCoin.
 

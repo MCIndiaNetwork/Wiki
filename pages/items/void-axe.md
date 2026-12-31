@@ -20,7 +20,7 @@ The Void Axe is a axe you make yourself. In your hand it looks like: Guardian Ax
 
 ## How to get it
 
-Make it at [[systems/forge|the Forge]] (Forge tier 3). Unlocks at tier 2 of the [[quests/collection-lapis|Lapis]] collection. Materials: 6 x Bluesoul ingot, 1 x Raw Bluesoul, 30 x Voidstone. It also costs 30 experience levels. Research takes 2 hours.
+Make it at [[systems/forge|the Forge]] (Forge tier 3). Unlocks at tier 2 of the [[quests/collection-lapis|Lapis]] collection. Materials: 6 x Bluesoul ingot, 1 x Raw Bluesoul, 30 x Voidstone. It also costs 60 experience levels. Research takes 2 hours.
 
 The quality you roll when you claim it changes the final numbers.
 

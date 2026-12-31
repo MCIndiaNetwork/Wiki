@@ -11,7 +11,7 @@ hidden: false
 generated: true
 ---
 <!-- wikigen:start -->
-Grow crops as in Minecraft. A harvest of ripe crops can also give an enchant book, gear or a little Dust.
+Grow crops as in Minecraft. A harvest of ripe crops can also give an enchant book, gear or a little Dust. There are also [[farming/new-crops|new crops]] and a [[farming/kitchen|kitchen]].
 
 ## Also
 
