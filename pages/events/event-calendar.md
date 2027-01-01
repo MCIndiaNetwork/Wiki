@@ -46,5 +46,5 @@ generated: true
 - [[events/special-nights|Special nights]]
 - [[events/weather-and-sky-stones|Weather and sky stones]]
 
-In game: /events and /calendar. Every night at 00:00 the server restarts, so no event starts close to midnight.
+In game: /events and /calendar. Every morning at 05:00 the server restarts, so no event starts close to that time.
 <!-- wikigen:end -->
