@@ -30,8 +30,14 @@ The network lets you connect with Java 1.8 and newer. **Survival** and **OneBloc
 Say yes when the game asks for the **resource pack**. Without it, many items look like normal items.
 
 ## Your account
-The first time, register with a password as the chat tells you. Do not share your password, not even with staff.
+The first time, you make a password. On Java 1.21.6 or newer and on Bedrock a window opens for this. On older versions, follow the chat. If the chat asks for a `/captcha` line, type it first.
+
+Do not share your password, not even with staff. If you closed the window, type `/loginbox`. Forgot your password? Make a ticket on our Discord.
+
+## Pick a game
+After you make your account, a window asks which game you want. **OneBlock** and **Survival** are good first games. Later, type `/play` to pick again.
 
 ## Next
 - [[start/survival-or-oneblock|Survival or OneBlock?]]
+- Other games: [[games/arcade|Arcade]], [[games/practice|Practice]] and [[games/bedwars|Bedwars]]
 - [[start/rules-and-help|Rules and help]]

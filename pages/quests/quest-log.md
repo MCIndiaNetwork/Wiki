@@ -35,3 +35,5 @@ Each line rewards items, books, Dust, keys, titles or furniture.
 
 See also [[quests/daily-quests|daily quests]]. The chapter has [[quests/story-of-the-frost-north|its own story]] too.
 <!-- wikigen:end -->
+
+Looking for chests? Try the [[quests/treasure-trails|treasure trails]].

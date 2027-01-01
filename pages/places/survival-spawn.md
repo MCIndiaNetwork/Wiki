@@ -8,7 +8,6 @@ summary: The safe middle of the world.
 tags: [spawn]
 order: 100
 hidden: false
-generated: true
 ---
 <!-- wikigen:start -->
 Type /spawn. PvP is off here and you cannot build.
@@ -21,7 +20,7 @@ Type /spawn. PvP is off here and you cannot build.
 - Crate Hall: the crates.
 - Gear Quarter: Item Bench and Enchanter.
 - Quest Square: the quest people.
-- Hall of Fame: leaderboards.
+- Hall of Fame: leaderboards and the winner walls, with the names of the first players to beat the story bosses.
 - Community: guilds and Discord.
 - Arena gate: the PvP arena.
 - Events: events at spawn.

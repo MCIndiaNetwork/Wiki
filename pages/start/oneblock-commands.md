@@ -109,3 +109,5 @@ The commands players use most on OneBlock.
 
 Some commands are only for voters. See [[systems/voting-oneblock|voting]].
 <!-- wikigen:end -->
+
+- `/fossils`: the [[systems/fossil-hall|Fossil Hall]]

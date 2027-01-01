@@ -42,3 +42,5 @@ You do not need to do all of this. Pick what you like.
 - Reach [[ranks/ranger|your first rank]].
 - Then visit your mine and [[places/crypt|the Crypt]]. You do not keep your inventory when you die there.
 <!-- wikigen:end -->
+
+Also try the [[systems/fossil-hall|Fossil Hall]] under your One Block.

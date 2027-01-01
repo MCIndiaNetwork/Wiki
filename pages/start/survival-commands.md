@@ -101,3 +101,9 @@ generated: true
 - /ignore name: hide a player
 - /sit: sit down
 <!-- wikigen:end -->
+
+## Story, challenges and trails
+
+- /story: [[systems/story-guide|your next story step]]
+- /challenge: [[systems/challenges|harder runs]]
+- /atlas: places and [[quests/treasure-trails|treasure trails]]

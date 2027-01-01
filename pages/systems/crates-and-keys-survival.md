@@ -8,14 +8,13 @@ summary: Two crates at spawn: the vote crate and the looks crate.
 tags: [crate, key]
 order: 100
 hidden: false
-generated: true
 ---
 <!-- wikigen:start -->
 Keys are free: you get them by voting, winning events and winning tournaments. Right click a crate at spawn to open it. Left click it to see every prize. Type /keys to see your keys.
 
 ## Vote crate
 
-- Key: vote on 3 sites in one day, or take 1st place in a weekly tournament.
+- Key: vote 3 times in one day, or take 1st place in a weekly tournament.
 - Prizes: golden carrots, XP bottles, firework rockets, ender pearls, name tag, banner pattern, music disc, particle trails, and also junk.
 
 ## Looks crate

@@ -71,3 +71,7 @@ Join https://discord.com/invite/VxhK5jVGQw and contact a staff member.
 
 Type /rules, or go to mcindia.net/rules.
 <!-- wikigen:end -->
+
+## When do the servers restart?
+
+Every day at **05:00**, India time. The lobby also restarts at **17:00**.

@@ -47,3 +47,5 @@ Chapter 1, Frost North, of The Still Wheel is open since 1 January 2027, 9 AM In
 
 The world stays, and you keep everything you have.
 <!-- wikigen:end -->
+
+Not sure what to do next? Type `/story`: see [[systems/story-guide|Story guide]].
