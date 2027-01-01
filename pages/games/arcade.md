@@ -16,4 +16,4 @@ Pick **Arcade** in the server menu. In the Arcade lobby each game has its own st
 - **Wing Run**: glide through the rings on 6 courses.
 - **Build Battle**: build and vote.
 - **Parkour**: type `/parkour`.
-- **UHC event**: a weekly event. Type `/uhcevent join`.
+- [[games/uhc|UHC]]: every Sunday at 3:00 PM IST. Type `/uhcevent join`.

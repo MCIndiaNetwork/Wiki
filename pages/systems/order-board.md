@@ -20,3 +20,5 @@ Open it from /menu. You post what you want and the price. Another player deliver
 - A fee of 5% is taken from each delivery and disappears.
 - Only plain items can be ordered: not renamed, enchanted or custom items.
 <!-- wikigen:end -->
+
+You can also open it with `/orders`. There you place an order, fill the order of another player and collect your items.

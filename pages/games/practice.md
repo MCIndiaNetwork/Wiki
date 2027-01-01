@@ -32,3 +32,7 @@ Hit timing, W-tap, Critical hit, Fishing rod, Golden apple, Heal pots, Bow and t
 3 goals each day. Finish all 3 on 7 days in a row for the title Regular.
 
 Choose the title you wear with `/titles`.
+
+## KitPvP
+
+Pick **KitPvP**, take a kit and fight the other players on the island. Your hits work there, also in the KitPvP duels (1 against 1) and in sumo.

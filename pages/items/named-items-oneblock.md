@@ -29,3 +29,9 @@ Change and improve them at the Item Bench with `/bench`. `/enchanter` sells ench
 - [[items/named-hoes|Named Hoes]]
 - [[items/named-shovels|Named Shovels]]
 <!-- wikigen:end -->
+
+## New
+
+- [[items/new-weapons-oneblock|23 new weapons]]
+- [[items/new-armour-oneblock|4 new armour sets]]
+- Many old weapons and armour pieces now show a rarity. Some also got a power.

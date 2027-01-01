@@ -22,3 +22,10 @@ Five contests run side by side. Entry is free. The top three win MCI Coin and a 
 
 See the standings with `/tournaments`. They reset on Monday at 00:00 IST.
 <!-- wikigen:end -->
+
+## Good to know
+
+- Your score stays when the server restarts.
+- You get your prize also when you won before.
+- `/tournament` opens the same screen as `/tournaments`.
+- A reminder comes in chat on Friday and on Sunday at 7:00 PM IST.

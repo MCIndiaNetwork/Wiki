@@ -21,3 +21,5 @@ Type /afkzone to go to the AFK Zone, or click its button in /menu.
 
 Now and then you must answer a short check. Do not use macros or clickers.
 <!-- wikigen:end -->
+
+When you type `/afk`, the chat shows you one time how to go to the AFK Zone. Click that line to go there.

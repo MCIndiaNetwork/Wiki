@@ -112,3 +112,9 @@ generated: true
 - /picture: [[systems/picture-maps|picture maps]] (donor ranks)
 - /wevent: [[events/joining-events|join events and come back]]
 - New here: [[start/survival-guide-bar|the guide bar]]
+
+## More
+
+- /orders: the order board
+- /claimmenu: the menu of your claim
+- /particles: particle trails
