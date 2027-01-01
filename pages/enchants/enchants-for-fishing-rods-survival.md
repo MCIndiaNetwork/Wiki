@@ -4,7 +4,7 @@ server: survival
 category: By item
 rarity: ""
 icon: ""
-summary: 10 Survival enchants that go on fishing rods.
+summary: 14 Survival enchants that go on fishing rods.
 tags: [enchant, list, fishing rods]
 order: 2
 hidden: false
@@ -17,6 +17,10 @@ generated: true
 | [[enchants/camp-cook|Camp Cook]] | 1 | Fish come out of the water cooked. |
 | [[enchants/finder|Finder]] | 3 | Your chance to find things is higher. |
 | [[enchants/fire-hook|Fire Hook]] | 3 | A hooked enemy burns for 2/3/4 seconds. |
+| [[enchants/fish-slap|Fish Slap]] | 3 | Hook an enemy: a wet fish slaps it for 2/3/4 damage. Wait 5 seconds. |
+| [[enchants/frog-rain|Frog Rain]] | 3 | 5/8/10% of catches bring 4/6/8 tiny frogs out of the water. Wait 30 seconds. |
+| [[enchants/old-salt|Old Salt]] | 3 | A catch gives 25/40/50% more XP. Wait 5 seconds. |
+| [[enchants/poisoned-hook|Poisoned Hook]] | 3 | 30/40/50% of hooked enemies are poisoned: 1/1/2 damage a second for 4 seconds. |
 | [[enchants/quick-hook-survival|Quick Hook]] | 3 | Fish bite 10/20/30% sooner. Not with Lure. |
 | [[enchants/rain-angler|Rain Angler]] | 3 | In rain, your chance to find things while fishing is higher. |
 | [[enchants/sea-caller|Sea Caller]] | 3 | Sometimes a catch brings a strong water mob with loot. |
