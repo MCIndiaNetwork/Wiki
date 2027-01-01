@@ -13,7 +13,7 @@ generated: true
 <!-- wikigen:start -->
 ## How do I join?
 
-Add the server play.mcindia.net in Minecraft Java Edition.
+Add the server play.mcindia.net in Minecraft. On Bedrock (phone, tablet, Windows) the port is 19132. Steps: [[start/how-to-join|How to join]].
 
 ## Do I need a password?
 
