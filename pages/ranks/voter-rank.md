@@ -21,3 +21,5 @@ Vote 3 times in one day on the 6 vote sites. You get the Voter rank for 24 hours
 
 See [[systems/voting-survival|voting]].
 <!-- wikigen:end -->
+
+Made a video about us? See the [[ranks/media-rank|Media rank]].

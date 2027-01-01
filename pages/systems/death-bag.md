@@ -20,3 +20,9 @@ When you die and no player killed you, your items go into a death bag at that pl
 - You get a warning 10 minutes and 1 minute before it is gone.
 - Type /deathbag to see your bags.
 <!-- wikigen:end -->
+
+## Finding your bag
+
+- The chat says where your bag is. The place also shows above your hotbar for a short time after you come back.
+- Type `/deathbag way` to get an arrow to your newest bag.
+- New players also get a line in chat to click.

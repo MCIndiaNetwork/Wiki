@@ -107,3 +107,8 @@ generated: true
 - /story: [[systems/story-guide|your next story step]]
 - /challenge: [[systems/challenges|harder runs]]
 - /atlas: places and [[quests/treasure-trails|treasure trails]]
+
+- /mobbar: [[systems/mob-health|mob health text]] off or on
+- /picture: [[systems/picture-maps|picture maps]] (donor ranks)
+- /wevent: [[events/joining-events|join events and come back]]
+- New here: [[start/survival-guide-bar|the guide bar]]

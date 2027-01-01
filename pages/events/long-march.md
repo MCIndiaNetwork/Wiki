@@ -32,3 +32,5 @@ Every Sunday at 19:30 India time, from 3 January 2027.
 
 Rewards are gear and loot like a [[events/supply-drops|supply drop]]. The winners also get a trophy.
 <!-- wikigen:end -->
+
+You can join and keep playing: see [[events/joining-events|how joining works]].

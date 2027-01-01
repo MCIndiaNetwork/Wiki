@@ -20,3 +20,5 @@ hidden: false
 
 Next: [[start/your-first-week|your first week]].
 <!-- wikigen:end -->
+
+A bar at the top shows your first steps: [[start/survival-guide-bar|guide bar]].

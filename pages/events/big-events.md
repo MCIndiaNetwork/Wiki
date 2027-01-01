@@ -28,3 +28,5 @@ Type /wevent join to join and /wevent leave to leave. Join opens 5 minutes befor
 
 Nothing is built in claims or at spawn. You need 2 hours of play for rewards.
 <!-- wikigen:end -->
+
+You can join and keep playing: see [[events/joining-events|how joining works]].
