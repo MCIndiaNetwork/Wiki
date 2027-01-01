@@ -33,3 +33,5 @@ The boss: [[bosses/looter-survival|Looter]].
 
 All events: [[events/event-calendar|event calendar]].
 <!-- wikigen:end -->
+
+Rarely a much harder boss comes: the [[bosses/corrupted-looter|Corrupted Looter]].
